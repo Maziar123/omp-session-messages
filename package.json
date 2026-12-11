@@ -1,0 +1,17 @@
+{
+	"name": "omp-session-messages",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"license": "MIT",
+	"description": "An omp extension that lists the current chat's own prompts in a scrollable overlay, each copyable and pastable.",
+	"scripts": {
+		"test": "bun test",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@oh-my-pi/pi-coding-agent": "19.4.11",
+		"typescript": "7.0.2",
+		"@types/bun": "1.4.5"
+	}
+}
